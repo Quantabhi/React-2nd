@@ -6,11 +6,11 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <Home />
+    <div>
+      <Navbar/>
+      <Home/>
       <Projects/>
-      <Footer />
+      <Footer/>
     </div>
   );
 }
